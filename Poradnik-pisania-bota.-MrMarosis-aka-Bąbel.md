@@ -18,12 +18,14 @@
 
 ## Rozdział zerowy " Od autora"
 
- No elo, poniższe dzieło nie powstałoby bez wyraźnej sugestii Grzes5003 który zauważył, że kod nasz nie jest nie trywialny i nasz grupowa społeczność 
+#Hello World
+ poniższe dzieło nie powstałoby bez wyraźnej sugestii Grzes5003 który zauważył, że kod nasz nie jest nie trywialny i nasz grupowa społeczność może nie zrozumieć działania mechanizmu gry. Wychodzę waszym potrzebom na przeciw i oddaję w wasze ręce krótki poradnik, jego zadaniem jest ułatwić wam pracę i pomóc w wykonaniu zadania.
 
 
 
 
 
+***
 ## Rozdział pierwszy "Jak napisać bota"
 
  Firma _Pixel company_ oddaje do Twojej dyspozycji gotowy kod zapewniający możliwość gry w texas hold'em poker.
