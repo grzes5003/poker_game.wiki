@@ -1,1 +1,1 @@
-Welcome to the poker_game wiki!
+Wiki traktująca o projekcie poker_game
