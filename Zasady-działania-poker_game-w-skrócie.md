@@ -13,7 +13,7 @@ W programie znajdują takie klasy się:
 ***
 
 #####Metody
-1. [`play()`](https://github.com/grzes5003/poker_game.wiki.git)
+1. [`play()`](https://github.com/grzes5003/poker_game/wiki/play())
 
 ***
 
