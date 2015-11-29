@@ -9,7 +9,7 @@ W programie znajdują takie klasy się:
 
 #####GameManager
    Jest podstawowym systemem sterującym. Zawiera Tablice `Graczy` która składa sie z:
-
+`
 struct Gracz {
 		Player *player;
 		int money;
@@ -17,3 +17,4 @@ struct Gracz {
 		stanGry stan;
 		int wygrane = 0;
 	};
+`
