@@ -10,6 +10,13 @@ W programie znajdują takie klasy się:
 ***
 
 ####GameManager
+***
+
+#####Metody
+1. [`play()`](https://github.com/grzes5003/poker_game.wiki.git)
+
+***
+
    Jest podstawowym systemem sterującym. Zawiera Tablice `Graczy` która składa sie z:
 ```c++
 struct Gracz {
