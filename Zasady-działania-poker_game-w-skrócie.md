@@ -1,5 +1,7 @@
 #Klasy
+
 W programie znajdują takie klasy się:
+
 1. GameManager. 
 2. Card. 
 3. Table. 
