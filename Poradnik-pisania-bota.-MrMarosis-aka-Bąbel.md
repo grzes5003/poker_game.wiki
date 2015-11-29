@@ -18,7 +18,7 @@
 
 ## Rozdział zerowy " Od autora"
 
-#Hello World
+####Hello World
  poniższe dzieło nie powstałoby bez wyraźnej sugestii Grzes5003 który zauważył, że kod nasz nie jest nie trywialny i nasz grupowa społeczność może nie zrozumieć działania mechanizmu gry. Wychodzę waszym potrzebom na przeciw i oddaję w wasze ręce krótki poradnik, jego zadaniem jest ułatwić wam pracę i pomóc w wykonaniu zadania.
 
 
