@@ -7,7 +7,9 @@ W programie znajdują takie klasy się:
        i
     -PlayerExamp - przykład bota
 
-#####GameManager
+***
+
+####GameManager
    Jest podstawowym systemem sterującym. Zawiera Tablice `Graczy` która składa sie z:
 ```c++
 struct Gracz {
@@ -24,5 +26,19 @@ enum stanGry { Gra = 1, Pass = 0, Niegra = -1 };
 ```
 i ile razy wygrał.
 #####Działanie gameManagera
-w gameManagerze istnieje metoda `play()`, która rozpoczyna całą rozgrywkę, a kończy jej działanie po tym jak pozostanie jeden gracz z jakimkolwiek funduszem 
+W gameManagerze istnieje metoda `play()`, która rozpoczyna całą rozgrywkę, a kończy jej działanie po tym jak pozostanie jeden gracz z jakimkolwiek funduszem. Po jej wywołaniu następuje zainicjowanie metody `rozdanie()`, która z kolei wywołuje pojedynczą `runda()` która jest odpowiednikiem jednej rundy, która na koniec wyłania wygranego. 
 
+***
+
+####Card
+Klasa będąca przedstawicielem pojedynczej karty. Każdy obiekt jest kartą dodaną potem do tablicy kart w `gameManagerze`. Karty są obiektami stałymi, których nie można zmienić.
+
+***
+
+####Table
+Klasa symbolizująca stół na który znajdują się karty, aktualna stawka, wszystkie pieniądze licytowane przez graczy i minimalna stawka licytacyjna.
+
+***
+
+####Player
+Gracz mający wgląd w swoje karty, i licytujący w grze jako bot. Klasa wirtualna na której podstawie można potem budować własnego bota. Po więcej informacji na ten temat zobacz artykuł dotyczący botów w grze
