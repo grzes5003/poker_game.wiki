@@ -1,11 +1,11 @@
 ###Klasy
 W programie znajdują takie klasy się:
-    -GameManager
-    -Card
-    -Table
-    -Player
+1.GameManager
+2.Card
+3.Table
+4.Player
        i
-    -PlayerExamp - przykład bota
+5.PlayerExamp - przykład bota
 
 ***
 
