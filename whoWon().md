@@ -1,0 +1,1 @@
+Metoda zwracająca przez referencję gracza `Gracz` z tablicy `playerList` który posiada najlepsze karty 
