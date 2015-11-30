@@ -16,7 +16,7 @@ W programie znajdują takie klasy się:
 #####Metody
 1. [`play()`](https://github.com/grzes5003/poker_game/wiki/play())
 2. [`rozdanie()`](https://github.com/grzes5003/poker_game/wiki/rozdanie())
-3. [`runda( int zaczyna )`](https://github.com/grzes5003/poker_game/wiki/runda())
+3. [`runda( int zaczyna )`](https://github.com/grzes5003/poker_game/wiki/runda(-int-zaczyna-))
 4. [`whoWon()`](https://github.com/grzes5003/poker_game/wiki/whoWon())
 
 ***
