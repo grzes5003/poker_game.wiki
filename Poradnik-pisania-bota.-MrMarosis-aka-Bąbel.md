@@ -6,9 +6,9 @@
 
 ### Spis treści:
 
-0. [ Od autora](https://github.com/grzes5003/poker_game/wiki/Poradnik-pisania-bota.-MrMarosis-aka-B%C4%85bel#rozdzia%C5%82-zerowy--od-autora)
-1. Wstęp.
-2. Karty.
+0. [ Od Autora.](https://github.com/grzes5003/poker_game/wiki/Poradnik-pisania-bota.-MrMarosis-aka-B%C4%85bel#rozdzia%C5%82-zerowy--od-autora)
+1. [Wstęp.](https://github.com/grzes5003/poker_game/wiki/Poradnik-pisania-bota.-MrMarosis-aka-B%C4%85bel#rozdzia%C5%82-pierwszy-jak-napisa%C4%87-bota)
+2. [Karty.](https://github.com/grzes5003/poker_game/wiki/Poradnik-pisania-bota.-MrMarosis-aka-B%C4%85bel#rozdzia%C5%82-pierwszy-jak-napisa%C4%87-bota)
 3. Odzywka.
 4. Przedstaw się.
 5. Credits.
