@@ -6,7 +6,7 @@
 
 ### Spis treści:
 
-0. Od Autora
+0.[ Od autora](https://github.com/grzes5003/poker_game/wiki/Poradnik-pisania-bota.-MrMarosis-aka-B%C4%85bel#rozdzia%C5%82-zerowy--od-autora)
 1. Wstęp.
 2. Karty.
 3. Odzywka.
