@@ -2,10 +2,10 @@
 
 W programie znajdują takie klasy się:
 
-1. GameManager. 
-2. Card. 
-3. Table. 
-4. Player. 
+1. [GameManager](https://github.com/grzes5003/poker_game/wiki/Zasady-dzia%C5%82ania-poker_game-w-skr%C3%B3cie#gamemanager) 
+2. [Card](https://github.com/grzes5003/poker_game/wiki/Zasady-dzia%C5%82ania-poker_game-w-skr%C3%B3cie#card) 
+3. [Table](https://github.com/grzes5003/poker_game/wiki/Zasady-dzia%C5%82ania-poker_game-w-skr%C3%B3cie#table) 
+4. [Player](https://github.com/grzes5003/poker_game/wiki/Zasady-dzia%C5%82ania-poker_game-w-skr%C3%B3cie#player)
 5. PlayerExamp - przykład bota
 
 ***
