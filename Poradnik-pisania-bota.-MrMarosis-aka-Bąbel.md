@@ -30,7 +30,7 @@
 
  Firma _Pixel company_ oddaje do Twojej dyspozycji gotowy kod zapewniający możliwość gry w texas hold'em poker.
 Wymaganiem wzięcia udziału w rozgrywce i otrzymania pozytywnej noty jest napisanie kodu, który będzie działał w środowisku gry, a nawet wygrywał. Na potrzeby tego poradnika skupimy się na pierwszym zagadnieniu - działaniu bota. Gorąco zachęcam do zapoznania się z całością kodu, w celu lepszego zrozumienia jego mechaniki. Preferowanym środowiskiem programistycznym jest Visual Studio 2015 (zawiera interpreter wraz z kompilatorem). Do pobrania
- [stąd](https://www.visualstudio.com/) . Następnie wybierz:
+ [stąd](https://www.visualstudio.com/). Następnie wybierz:
 
 ![](https://i.gyazo.com/7ae0ebfa20ab09857c53c134a01fc2e7.png)
 
